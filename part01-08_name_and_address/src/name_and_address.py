@@ -1,0 +1,7 @@
+name = input()
+last_name = input()
+adress = input()
+city = input()
+print(f"{name} {last_name}")
+print(adress)
+print(city)
